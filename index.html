@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#183c32" />
+    <meta name="description" content="A field guide to the 11 countries of Southeast Asia: stories, places, and culture across ASEAN." />
+    <title>ASEAN Field Guide — Southeast Asia, slowly</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="ASEAN Field Guide home">
+        <span class="brand-symbol" aria-hidden="true">A</span>
+        <span class="brand-name">ASEAN <i>field guide</i></span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#countries">The countries</a>
+        <a href="#about">The region</a>
+        <a class="nav-cta" href="#countries">Start exploring <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A field guide to Southeast Asia <span class="eyebrow-line"></span> No. 01</p>
+          <h1 id="hero-title">A little closer<br />to <em>somewhere</em>.</h1>
+          <p class="hero-lead">Eleven countries. Countless ways to see the world. Find your way through the flavors, coastlines, and everyday wonders of ASEAN.</p>
+          <a class="hero-link" href="#countries">Meet the region <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="note-rule"></span><span>Made for curious minds<br /><b>Updated for 2026</b></span></div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Tropical limestone islands rising from turquoise water">
+          <div class="art-label"><span>01 / 11</span><span>Somewhere in the tropics</span></div>
+          <div class="art-caption"><span class="caption-star" aria-hidden="true">✳</span><span>Go where the<br /><em>water turns blue.</em></span></div>
+          <div class="hero-stamp" aria-hidden="true"><strong>11</strong><span>countries<br />one region</span></div>
+        </div>
+        <div class="hero-bottomline"><span>10° N, 105° E</span><span class="bottomline-track"></span><span>Between the mountains & the sea</span></div>
+      </section>
+
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>ASEAN, by heart</span><b>✳</b><span>Mountains to monsoon</span><b>✳</b><span>11 ways to feel somewhere new</span><b>✳</b><span>ASEAN, by heart</span><b>✳</b><span>Mountains to monsoon</span><b>✳</b><span>11 ways to feel somewhere new</span><b>✳</b>
+        </div>
+      </div>
+
+      <section class="countries-section" id="countries" aria-labelledby="countries-title">
+        <div class="section-topline"><span>01 — The atlas</span><span>11 countries / one region</span></div>
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Pick a place to begin</p>
+            <h2 id="countries-title">Where to, <em>today?</em></h2>
+          </div>
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true"></span>
+            <span class="sr-only">Search countries</span>
+            <input id="country-search" type="search" placeholder="Country, capital, or feeling..." autocomplete="off" />
+            <kbd>/</kbd>
+          </label>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filter countries by region">
+          <span class="filter-label">BROWSE BY</span>
+          <button class="filter-chip active" type="button" data-region="all" aria-pressed="true">All places <span>11</span></button>
+          <button class="filter-chip" type="button" data-region="mainland" aria-pressed="false">Mainland</button>
+          <button class="filter-chip" type="button" data-region="island" aria-pressed="false">Islands & coast</button>
+        </div>
+        <div class="country-grid" id="country-grid"></div>
+        <p class="empty-state" id="empty-state" hidden>No places found. Try another search.</p>
+        <p class="grid-footnote"><span aria-hidden="true">✳</span> Take the scenic route. Each place has a story worth staying for.</p>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div class="about-image" role="img" aria-label="Southeast Asian mountain landscape in soft morning light"></div>
+        <div class="about-copy">
+          <p class="section-kicker">02 — A shared home</p>
+          <h2 id="about-title">Different roots.<br /><em>Common ground.</em></h2>
+          <p>From mainland valleys to far-flung islands, Southeast Asia is a region of extraordinary variety—and a community built on cooperation, shared hopes, and lasting connections.</p>
+          <div class="about-facts">
+            <div><strong>11</strong><span>member countries</span></div>
+            <div><strong>1967</strong><span>year ASEAN began</span></div>
+            <div><strong>1</strong><span>region, many stories</span></div>
+          </div>
+          <a href="#countries" class="about-link">Explore all 11 countries <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand" href="#home"><span class="brand-symbol" aria-hidden="true">A</span><span class="brand-name">ASEAN <i>field guide</i></span></a>
+      <p>A good place to get a little lost.</p>
+      <a href="#home" class="back-top">Back to the beginning ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
